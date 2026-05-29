@@ -15,7 +15,8 @@
 
 MONGO_URI=mongodb+srv://user:password@cluster.mongodb.net/
 
-Python-залежності
+
+Python-залежності:
 
 pymongo==4.7.3
 
