@@ -18,9 +18,13 @@ MONGO_URI=mongodb+srv://user:password@cluster.mongodb.net/
 Python-залежності
 
 pymongo==4.7.3
+
 pandas==2.2.2
+
 kaggle==1.6.14
+
 python-dotenv==1.0.1
+
 tqdm==4.66.4
 
 
